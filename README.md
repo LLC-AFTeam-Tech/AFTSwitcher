@@ -3,6 +3,10 @@
 <h3 align="center">Пишите на двух языках, не отвлекаясь на раскладку.</h3>
 <p align="center">Наберите слово и нажмите пробел. AFTSwitcher исправит раскладку прямо в тексте.<br>Дважды нажмите <kbd>Shift</kbd>, чтобы отменить замену.</p>
 
+<p align="center"><strong>Windows 11</strong>　·　<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v0.1.0/AFTSwitcher-0.1.0-windows-x64.zip"><strong>Скачать ZIP для Windows</strong></a>　·　<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v0.1.0">Установка и SHA-256</a><br>Бета 0.1.0 для Блокнота · без подписи · x64 проверена под эмуляцией на ARM64</p>
+
+## Версия для Mac
+
 <p align="center"><a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/AFTSwitcher-3.2.0-arm64.dmg"><img src="assets/download.png" width="285" alt="Скачать AFTSwitcher для Mac в формате DMG"></a></p>
 <p align="center"><strong>Apple Silicon · macOS 13+</strong>　·　Бета 3.2.0　·　5,2 МБ<br>
 <a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/SHA256SUMS.txt">SHA-256</a>　 ·　<a href="#install">Установка</a>　 ·　<a href="#english">English</a>　 ·　<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/issues">Обратная связь</a></p>
