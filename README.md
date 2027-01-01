@@ -1,15 +1,27 @@
-<p align="center"><img src="assets/cover.png" width="100%" alt="AFTSwitcher для Mac · ghbdtn → привет · RU ↔ EN"></p>
+<p align="center"><img src="assets/platforms.png" width="100%" alt="AFTSwitcher для Mac и Windows · ghbdtn → привет · RU ↔ EN"></p>
 
 <h3 align="center">Пишите на двух языках, не отвлекаясь на раскладку.</h3>
 <p align="center">Наберите слово и нажмите пробел. AFTSwitcher исправит раскладку прямо в тексте.<br>Дважды нажмите <kbd>Shift</kbd>, чтобы отменить замену.</p>
 
-<p align="center"><strong>Windows 11</strong>　·　<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v0.1.0/AFTSwitcher-0.1.0-windows-x64.zip"><strong>Скачать ZIP для Windows</strong></a>　·　<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v0.1.0">Установка и SHA-256</a><br>Бета 0.1.0 для Блокнота · без подписи · x64 проверена под эмуляцией на ARM64</p>
+<p align="center">
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/AFTSwitcher-3.2.0-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v0.2.0/AFTSwitcher-0.2.0-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
+</p>
 
-## Версия для Mac
+| Платформа | Версия | Первый запуск |
+| --- | --- | --- |
+| macOS 13+ · Apple Silicon | 3.2.0 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/SHA256SUMS.txt) |
+| Windows 11 · x64 | 0.2.0 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v0.2.0) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v0.2.0/SHA256SUMS.txt) |
 
-<p align="center"><a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/AFTSwitcher-3.2.0-arm64.dmg"><img src="assets/download.png" width="285" alt="Скачать AFTSwitcher для Mac в формате DMG"></a></p>
-<p align="center"><strong>Apple Silicon · macOS 13+</strong>　·　Бета 3.2.0　·　5,2 МБ<br>
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/SHA256SUMS.txt">SHA-256</a>　 ·　<a href="#install">Установка</a>　 ·　<a href="#english">English</a>　 ·　<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/issues">Обратная связь</a></p>
+## Windows
+
+<p align="center"><img src="assets/windows-panel.png" width="484" alt="Панель AFTSwitcher для Windows с режимами Авто, Вручную и Пауза"></p>
+
+Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и выберите **«Авто»**. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
+
+Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v0.2.0).
+
+## Mac
 
 > **Первый запуск на Mac** · Если macOS не удаётся проверить разработчика, [вот как открыть AFTSwitcher](#install).
 
