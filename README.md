@@ -7,7 +7,7 @@
 <p align="center"><strong>Apple Silicon · macOS 13+</strong>　·　Бета 3.2.0　·　5,2 МБ<br>
 <a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/SHA256SUMS.txt">SHA-256</a>　 ·　<a href="#install">Установка</a>　 ·　<a href="#english">English</a>　 ·　<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/issues">Обратная связь</a></p>
 
-> Бета подписана ad hoc и не прошла нотарификацию Apple. Если macOS блокирует запуск, остановите установку и оставьте защиту включённой.
+> **Первый запуск на Mac** · Если macOS не удаётся проверить разработчика, [вот как открыть AFTSwitcher](#install).
 
 ## Две раскладки, один пробел
 
@@ -42,9 +42,25 @@
 
 <a id="install"></a>
 
-## Первый запуск
+## Установка и первый запуск
 
-1. Сверьте SHA-256 образа. Откройте DMG, перетащите AFTSwitcher Native в Applications и запустите из «Программ».
+1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/AFTSwitcher-3.2.0-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v3.2.0/SHA256SUMS.txt).
+2. Откройте образ и перетащите **AFTSwitcher Native** в папку **Applications**.
+3. В Finder откройте **Программы** и дважды нажмите **AFTSwitcher Native**. Если приложение открылось, переходите к настройке.
+
+### Если macOS не может проверить разработчика
+
+Бета подписана ad hoc и не прошла нотарификацию Apple. Если вы доверяете этой копии, можно разрешить запуск только для AFTSwitcher.
+
+1. Закройте предупреждение. Откройте меню ** → Системные настройки → Конфиденциальность и безопасность**.
+2. Прокрутите до раздела **Безопасность**. Рядом с **AFTSwitcher Native** нажмите **«Открыть»**, затем **«Всё равно открыть»**. В некоторых версиях macOS сразу видна вторая кнопка.
+3. Подтвердите действие по запросу macOS. В дальнейшем запускайте приложение обычным двойным щелчком.
+
+Кнопка доступна примерно час после попытки запуска. Если прошло больше времени, снова откройте приложение из «Программ». Если macOS сообщает о вредоносном ПО или повреждении файла, не запускайте его. [Инструкция Apple](https://support.apple.com/ru-ru/guide/mac-help/mh40616/mac)
+
+### Настройка
+
+1. Нажмите значок AFTSwitcher в строке меню вверху экрана.
 2. Проверьте, что в macOS добавлены ABC или US и «Русская» или «Русская — ПК». В настройках приложения откройте «Песочница» → «Проверить раскладки».
 3. Программа запускается на паузе. Для исправления текста ей нужен «Универсальный доступ». Это широкое разрешение на управление Mac. Выдавайте его только при доверии к приложению в «Конфиденциальность и безопасность».
 4. Выберите «Авто» и нажмите «Возобновить». В новом пустом документе TextEdit наберите ghbdtn и пробел. Ожидается «привет». Сразу дважды нажмите Shift для отмены. В ручном режиме двойной Shift исправляет последнее слово или выделение.
@@ -54,9 +70,11 @@
 
 ## English
 
-Local Russian ↔ English keyboard layout correction. This ad hoc build is not notarized. If macOS blocks launch, stop installation and keep security protections enabled.
+Local Russian ↔ English keyboard layout correction. This ad hoc build is not notarized. If macOS cannot verify the developer, follow the steps below only for a trusted copy.
 
-Verify the DMG checksum, drag the app to Applications and launch it there. Enable ABC or US and Russian or Russian PC input sources. Only grant Accessibility if you trust the app. It allows control of your Mac. Choose «Авто» and click «Возобновить» to resume. Try ghbdtn followed by a space in a blank TextEdit document. Double-tap Shift immediately to undo or use it in manual mode to convert a selection. Report only synthetic examples.
+Verify the DMG checksum, drag the app to Applications and launch it there. If the developer cannot be verified, go to **System Settings → Privacy & Security → Security** and choose **Open Anyway** for AFTSwitcher Native. Confirm when prompted. This option is available for about an hour after the launch attempt. Do not open files flagged as damaged or malicious. [Apple guide](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
+
+Enable ABC or US and Russian or Russian PC input sources. Only grant Accessibility if you trust the app. It allows control of your Mac. Choose «Авто» and click «Возобновить» to resume. Try ghbdtn followed by a space in a blank TextEdit document. Double-tap Shift immediately to undo or use it in manual mode to convert a selection. Report only synthetic examples.
 
 ## Data credits
 
