@@ -4,26 +4,33 @@
 <p align="center">Наберите слово и нажмите пробел. AFTSwitcher исправит раскладку прямо в тексте.<br>Дважды нажмите <kbd>Shift</kbd>, чтобы отменить замену.</p>
 
 <p align="center">
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.0.1/AFTSwitcher-4.0.1-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.0.1/AFTSwitcher-1.0.1-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/AFTSwitcher-4.1.0-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.1.0/AFTSwitcher-1.1.0-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
 </p>
 
 | Платформа | Версия | Первый запуск |
 | --- | --- | --- |
-| macOS 13+ · Apple Silicon | 4.0.1 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.0.1/SHA256SUMS.txt) |
-| Windows 11 · x64 | 1.0.1 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.0.1) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.0.1/SHA256SUMS.txt) |
+| macOS 13+ · Apple Silicon | 4.1.0 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/SHA256SUMS.txt) |
+| Windows 11 · x64 | 1.1.0 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.1.0) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.1.0/SHA256SUMS.txt) |
 
 ## Т9 для русского и английского
 
-**Что изменилось в Т9** · Теперь по пробелу распознаются `пожалуста` → **пожалуйста**, `tomorow` → **tomorrow**, `becuase` → **because** и случайное нажатие соседней клавиши внутри слова. Если варианты близки, Т9 чаще пропускает замену. Расширена защита команд и технических терминов.
+**До двух опечаток в слове** · Наберите фразу и нажмите пробел. Дважды нажмите Shift сразу после исправления, чтобы вернуть исходное слово.
 
-Наберите слово и нажмите пробел. Если вы промахнулись по соседней клавише, пропустили букву, повторили её или перепутали две буквы местами, Т9 попробует исправить слово в текущей раскладке.
+| Вы набрали | После пробела |
+| --- | --- |
+| он вчера рабоатл | он вчера **работал** |
+| она вчера рабоатл | она вчера **работала** |
+| мне нужна инфомраиця | мне нужна **информация** |
+| save the docuemntt | save the **document** |
+
+Т9 сверяет до трёх предыдущих слов с локальным списком сочетаний. Если подходящей фразы нет, для слов из 8–22 букв он ищет единственный подходящий вариант с двумя опечатками. Незнакомые имена и термины иногда исправляются ошибочно. Для кода выбирайте ручной режим.
+
+Одна опечатка исправляется в текущей раскладке.
 
 | Соседняя клавиша | Пропуск | Повтор | Перестановка |
 | --- | --- | --- | --- |
 | `приыет` → **привет** | `спсибо` → **спасибо** | `helllo` → **hello** | `teh` → **the** |
-
-**Дважды нажмите Shift сразу после замены**, чтобы вернуть исходное слово. Т9 использует локальный частотный словарь и учитывает некоторые сочетания с предыдущим словом. Он может пропустить опечатку или ошибиться в редком имени. Для кода выбирайте ручной режим.
 
 Т9 включён по умолчанию в режиме «Авто». На Mac переключатель находится в «Настройки → Исправления», в Windows — в меню значка AF в трее. При перезапуске Windows-версии Т9 снова включается.
 
@@ -35,7 +42,7 @@
 
 Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и выберите **«Авто»**. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
 
-Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.0.1).
+Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.1.0).
 
 ## Mac
 
@@ -76,7 +83,7 @@
 
 ## Установка и первый запуск
 
-1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.0.1/AFTSwitcher-4.0.1-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.0.1/SHA256SUMS.txt).
+1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/AFTSwitcher-4.1.0-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/SHA256SUMS.txt).
 2. Откройте образ и перетащите **AFTSwitcher Native** в папку **Applications**.
 3. В Finder откройте **Программы** и дважды нажмите **AFTSwitcher Native**. Если приложение открылось, переходите к настройке.
 
@@ -102,7 +109,7 @@
 
 ## English
 
-Local Russian ↔ English layout correction and offline spelling repair. Type helllo and a space to get hello. Double-tap Shift to undo. This ad hoc build is not notarized. If macOS cannot verify the developer, follow the steps below only for a trusted copy.
+Local Russian ↔ English layout correction and offline spelling repair. Try save the docuemntt followed by a space. The local engine checks up to three preceding words and can repair two typos in a single word. Double-tap Shift to undo. This ad hoc build is not notarized. If macOS cannot verify the developer, follow the steps below only for a trusted copy.
 
 Verify the DMG checksum, drag the app to Applications and launch it there. If the developer cannot be verified, go to **System Settings → Privacy & Security → Security** and choose **Open Anyway** for AFTSwitcher Native. Confirm when prompted. This option is available for about an hour after the launch attempt. Do not open files flagged as damaged or malicious. [Apple guide](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
 
@@ -110,7 +117,7 @@ Enable ABC or US and Russian or Russian PC input sources. Only grant Accessibili
 
 ## Data credits
 
-FrequencyWords © Hermit Dave and contributors, OpenSubtitles 2016 (OPUS). Original lists and AFTeam filtered indexes and trigram tables are available in Contents/Resources/Lexicon under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The embedded T9 lookup index uses the same data license. See NOTICE.txt there for sources and changes. This license applies to the data only.
+FrequencyWords © Hermit Dave and contributors, OpenSubtitles 2016 (OPUS). Original lists and AFTeam filtered indexes and trigram tables are available in Contents/Resources/Lexicon under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Both embedded T9 indexes use the same data license. See NOTICE.txt there for sources and changes. This license applies to the data only.
 
 
 <p align="center"><img src="assets/icon.png" width="72" alt="AFTSwitcher"><br><strong>Сделано AFTeam в 2027</strong></p>
