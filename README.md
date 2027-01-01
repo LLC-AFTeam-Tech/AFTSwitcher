@@ -4,14 +4,14 @@
 <p align="center">Наберите слово и нажмите пробел. AFTSwitcher исправит раскладку прямо в тексте.<br>Дважды нажмите <kbd>Shift</kbd>, чтобы отменить замену.</p>
 
 <p align="center">
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/AFTSwitcher-4.1.0-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.1.0/AFTSwitcher-1.1.0-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.1/AFTSwitcher-4.1.1-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.1.1/AFTSwitcher-1.1.1-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
 </p>
 
 | Платформа | Версия | Первый запуск |
 | --- | --- | --- |
-| macOS 13+ · Apple Silicon | 4.1.0 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/SHA256SUMS.txt) |
-| Windows 11 · x64 | 1.1.0 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.1.0) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.1.0/SHA256SUMS.txt) |
+| macOS 13+ · Apple Silicon | 4.1.1 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.1/SHA256SUMS.txt) |
+| Windows 11 · x64 | 1.1.1 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.1.1) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.1.1/SHA256SUMS.txt) |
 
 ## Т9 для русского и английского
 
@@ -22,7 +22,11 @@
 | он вчера рабоатл | он вчера **работал** |
 | она вчера рабоатл | она вчера **работала** |
 | мне нужна инфомраиця | мне нужна **информация** |
+| должно заончится | должно **закончиться** |
+| two docuemnt | two **documents** |
 | save the docuemntt | save the **document** |
+
+Т9 различает «закончится» и «закончиться» при исправлении опечатки после «должно», «нужно» и похожих слов. Для частых английских существительных учитывает число после one, two, several и других подсказок. Уже правильно написанные словарные формы эти правила не меняют.
 
 Т9 сверяет до трёх предыдущих слов с локальным списком сочетаний. Если подходящей фразы нет, для слов из 8–22 букв он ищет единственный подходящий вариант с двумя опечатками. Незнакомые имена и термины иногда исправляются ошибочно. Для кода выбирайте ручной режим.
 
@@ -42,7 +46,7 @@
 
 Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и выберите **«Авто»**. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
 
-Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.1.0).
+Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.1.1).
 
 ## Mac
 
@@ -83,7 +87,7 @@
 
 ## Установка и первый запуск
 
-1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/AFTSwitcher-4.1.0-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.0/SHA256SUMS.txt).
+1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.1/AFTSwitcher-4.1.1-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.1.1/SHA256SUMS.txt).
 2. Откройте образ и перетащите **AFTSwitcher Native** в папку **Applications**.
 3. В Finder откройте **Программы** и дважды нажмите **AFTSwitcher Native**. Если приложение открылось, переходите к настройке.
 
