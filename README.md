@@ -4,14 +4,30 @@
 <p align="center">Наберите слово и нажмите пробел. AFTSwitcher исправит раскладку прямо в тексте.<br>Дважды нажмите <kbd>Shift</kbd>, чтобы отменить замену.</p>
 
 <p align="center">
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.2/AFTSwitcher-5.0.2-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v2.0.1/AFTSwitcher-2.0.1-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.1.0/AFTSwitcher-5.1.0-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v2.1.0/AFTSwitcher-2.1.0-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
 </p>
 
 | Платформа | Версия | Первый запуск |
 | --- | --- | --- |
-| macOS 13+ · Apple Silicon | 5.0.2 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.2/SHA256SUMS.txt) |
-| Windows 11 · x64 | 2.0.1 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v2.0.1) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v2.0.1/SHA256SUMS.txt) |
+| macOS 13+ · Apple Silicon | 5.1.0 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.1.0/SHA256SUMS.txt) |
+| Windows 11 · x64 | 2.1.0 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v2.1.0) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v2.1.0/SHA256SUMS.txt) |
+
+## Фразы и названия
+
+Включите автосмену раскладки и наберите пример в пустом документе. После последнего слова нажмите пробел. Если первое слово похоже на начало знакомого названия, программа может подождать продолжения. Например, буква `ч` в конце `ьувшфыефешщт ч` превращается в `x` вместе с названием.
+
+| Набрано | После пробела |
+| --- | --- |
+| `ьувшфыефешщт ч` | `mediastation x` |
+| `шзрщту ч` | `iphone x` |
+| `чищч ыукшуы ч` | `xbox series x` |
+| `Zyltrc Rfhns` | `Яндекс Карты` |
+| `yf cdzpb` | `на связи` |
+
+Регистр соответствует нажатым клавишам. Программа проверяет до пяти слов и может сменить раскладку уже в середине фразы. Двойной **Shift** сразу после замены отменяет последнюю правку. Если название поменялось целиком, вернутся все его слова.
+
+Отдельные слова вроде `apple` могут ждать продолжения. Для ручного исправления выделите нужный фрагмент и дважды нажмите **Shift**. В macOS режим можно отключить в **Настройки → Исправления → Исправлять несколько слов**. Не все названия и фразы распознаются автоматически.
 
 ## Исправление адреса без пробела
 
@@ -86,7 +102,7 @@
 
 Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и снимите паузу через значок в трее. Проверить первое слово можно сразу во встроенном поле. Если Блокнот прервал замену, AFTSwitcher снимает своё выделение только после проверки активного поля, текста, границ выделения и раскладки. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
 
-Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v2.0.1).
+Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v2.1.0).
 
 ## Mac
 
@@ -127,7 +143,7 @@
 
 ## Установка и первый запуск
 
-1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.2/AFTSwitcher-5.0.2-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.2/SHA256SUMS.txt).
+1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.1.0/AFTSwitcher-5.1.0-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.1.0/SHA256SUMS.txt).
 2. Откройте образ и перетащите **AFTSwitcher** в папку **Applications**.
 3. В Finder откройте **Программы** и дважды нажмите **AFTSwitcher**. Если приложение открылось, переходите к настройке.
 
@@ -152,6 +168,11 @@
 [Сообщить об ошибке / Report a bug](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/issues) — укажите версию macOS, редактор и вымышленный пример. Не публикуйте личные данные.
 
 ## English
+
+With automatic layout switching on, type ьувшфыефешщт ч using Russian
+and press Space to get mediastation x. The app may wait for another
+word when it recognizes the start of a name. Double-tap Shift to undo
+the last edit. The app checks up to five words and preserves key case.
 
 Type the keys for `https://` with the Russian layout active. Both `реезыЖ//` and, on standard Russian Windows keyboards, `реезыЖ..` switch to `https://` without a space. The app does not open the address. Double-tap Shift to undo.
 
