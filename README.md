@@ -4,14 +4,14 @@
 <p align="center">Наберите слово и нажмите пробел. AFTSwitcher исправит раскладку прямо в тексте.<br>Дважды нажмите <kbd>Shift</kbd>, чтобы отменить замену.</p>
 
 <p align="center">
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.0/AFTSwitcher-4.2.0-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.2.0/AFTSwitcher-1.2.0-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.1/AFTSwitcher-4.2.1-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.2.1/AFTSwitcher-1.2.1-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
 </p>
 
 | Платформа | Версия | Первый запуск |
 | --- | --- | --- |
-| macOS 13+ · Apple Silicon | 4.2.0 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.0/SHA256SUMS.txt) |
-| Windows 11 · x64 | 1.2.0 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.2.0) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.2.0/SHA256SUMS.txt) |
+| macOS 13+ · Apple Silicon | 4.2.1 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.1/SHA256SUMS.txt) |
+| Windows 11 · x64 | 1.2.1 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.2.1) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.2.1/SHA256SUMS.txt) |
 
 ## Т9 для русского и английского
 
@@ -19,6 +19,8 @@
 
 | Вы набрали | После пробела |
 | --- | --- |
+| нужна автоматизция | нужна **автоматизация** |
+| check the bibliogaphy | check the **bibliography** |
 | на холме обсреватория | на холме **обсерватория** |
 | она недавно организвоал | она недавно **организовала** |
 | two small telescpoe | two small **telescopes** |
@@ -28,6 +30,8 @@
 | должно заончится | должно **закончиться** |
 | two docuemnt | two **documents** |
 | save the docuemntt | save the **document** |
+
+Если пропустили одну букву внутри длинного слова, Т9 проверяет варианты по расширенному словарю. Для слов из 10–21 буквы он может восстановить пропуск, когда нашёл один вариант и исходная форма не защищена.
 
 Т9 исправляет некоторые перестановки и повторы букв в редких словах длиной от 10 до 22 букв. При выборе окончания он может учесть местоимение через наречие или числительное через прилагательное. Если слово написано правильно, эти правила согласования его не меняют.
 
@@ -49,9 +53,9 @@
 
 <p align="center"><img src="assets/windows-panel.png" width="484" alt="Панель AFTSwitcher для Windows с режимами Авто, Вручную и Пауза"></p>
 
-Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и выберите **«Авто»**. Перед первой проверкой во встроенном поле подождите пару секунд, иначе панель может пропустить замену. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
+Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и выберите **«Авто»**. Проверить первое слово можно сразу во встроенном поле. Если Блокнот прервал замену, AFTSwitcher снимает своё выделение только после проверки активного поля, текста, границ выделения и раскладки. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
 
-Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.2.0).
+Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.2.1).
 
 ## Mac
 
@@ -92,7 +96,7 @@
 
 ## Установка и первый запуск
 
-1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.0/AFTSwitcher-4.2.0-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.0/SHA256SUMS.txt).
+1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.1/AFTSwitcher-4.2.1-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.1/SHA256SUMS.txt).
 2. Откройте образ и перетащите **AFTSwitcher Native** в папку **Applications**.
 3. В Finder откройте **Программы** и дважды нажмите **AFTSwitcher Native**. Если приложение открылось, переходите к настройке.
 
@@ -118,7 +122,7 @@
 
 ## English
 
-Local Russian ↔ English layout correction and offline spelling repair. Try two small telescpoe followed by a space to get two small telescopes. The new version also handles swapped and repeated letters in some uncommon words. The local engine checks up to three preceding words and can repair two typos in a single word. Double-tap Shift to undo. This ad hoc build is not notarized. If macOS cannot verify the developer, follow the steps below only for a trusted copy.
+Local Russian ↔ English layout correction and offline spelling repair. Try two small telescpoe followed by a space to get two small telescopes. The new version can also restore a missing letter inside some uncommon words. On Windows, the built-in test field now handles the first space directly. The local engine checks up to three preceding words and can repair two typos in a single word. Double-tap Shift to undo. This ad hoc build is not notarized. If macOS cannot verify the developer, follow the steps below only for a trusted copy.
 
 Verify the DMG checksum, drag the app to Applications and launch it there. If the developer cannot be verified, go to **System Settings → Privacy & Security → Security** and choose **Open Anyway** for AFTSwitcher Native. Confirm when prompted. This option is available for about an hour after the launch attempt. Do not open files flagged as damaged or malicious. [Apple guide](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
 
