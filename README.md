@@ -4,21 +4,38 @@
 <p align="center">Наберите слово и нажмите пробел. AFTSwitcher исправит раскладку прямо в тексте.<br>Дважды нажмите <kbd>Shift</kbd>, чтобы отменить замену.</p>
 
 <p align="center">
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.3/AFTSwitcher-4.2.3-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
-<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.2.3/AFTSwitcher-1.2.3-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.0/AFTSwitcher-5.0.0-arm64.dmg"><img src="assets/download.png" width="275" alt="Скачать для Mac"></a>
+<a href="https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v2.0.0/AFTSwitcher-2.0.0-windows-x64.zip"><img src="assets/windows.png" width="275" alt="Скачать для Windows"></a>
 </p>
 
 | Платформа | Версия | Первый запуск |
 | --- | --- | --- |
-| macOS 13+ · Apple Silicon | 4.2.3 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.3/SHA256SUMS.txt) |
-| Windows 11 · x64 | 1.2.3 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.2.3) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v1.2.3/SHA256SUMS.txt) |
+| macOS 13+ · Apple Silicon | 5.0.0 · бета | [Установка](#install) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.0/SHA256SUMS.txt) |
+| Windows 11 · x64 | 2.0.0 · бета | [Установка](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v2.0.0) · [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/windows-v2.0.0/SHA256SUMS.txt) |
+
+## Всё под рукой
+
+<p align="center"><img src="assets/panel.png" width="376" alt="Панель Mac с кнопкой паузы и переключателями раскладки, Т9 и терминала"></p>
+
+**Левый клик** по значку открывает панель. **Правый клик** сразу ставит AFTSwitcher на паузу или возобновляет работу. Отдельное главное окно больше не нужно. На Mac дополнительные команды и диагностика доступны через **•••**.
+
+### Как узнать о новой версии
+
+На Mac откройте **Настройки → Основные → Проверить обновления**, в Windows — **Настройки → Проверить обновления**. Включите ежедневную проверку, чтобы узнавать о новых версиях. На Mac появится точка на значке и ссылка в панели. В Windows программа покажет уведомление, а ссылка появится в настройках. Установка вручную по ссылке на выпуск для вашей системы. Если у вас Mac 4.x или Windows 1.x, скачайте новую версию кнопкой вверху страницы.
+
+По умолчанию проверка выключена. При проверке приложение запрашивает публичный список выпусков GitHub, включая беты. GitHub видит сетевой адрес запроса. Текст, словарь и статистика набора остаются на устройстве.
 
 ## Т9 для русского и английского
 
-**До двух опечаток в слове** · Наберите фразу и нажмите пробел. Дважды нажмите Shift сразу после исправления, чтобы вернуть исходное слово.
+Наберите фразу и нажмите пробел. Дважды нажмите Shift сразу после исправления, чтобы вернуть исходное слово.
 
 | Вы набрали | После пробела |
 | --- | --- |
+| ПРивет | **Привет** |
+| какдела | **как дела** |
+| goodmorning | **good morning** |
+| она вчера утром уже успешно рабоатл | она вчера утром уже успешно **работала** |
+| two really interesting new local proejct | two really interesting new local **projects** |
 | они подстригат | они **подстригают** |
 | она подстригат | она **подстригает** |
 | нужно подстригат | нужно **подстригать** |
@@ -31,11 +48,11 @@
 | мне нужна инфомраиця | мне нужна **информация** |
 | save the docuemntt | save the **document** |
 
-Т9 учитывает до трёх предыдущих слов. В примерах выше одно и то же «подстригат» получает три разных окончания. Если подходящих вариантов несколько и контекст не помогает, Т9 может оставить слово как есть.
+Для некоторых фраз Т9 учитывает до семи предыдущих слов. В примерах выше одно и то же «подстригат» получает три разных окончания. Если подходящих вариантов несколько и контекст не помогает, Т9 может оставить слово как есть.
 
 При пропуске буквы Т9 учитывает родственные формы и предыдущий предлог. В английских словах он также может восстановить последнюю согласную в окончаниях вроде -ness и -less.
 
-Для некоторых редких слов Т9 распознаёт перестановку, повтор или пропуск буквы. В словах длиной 8–22 буквы он также ищет варианты с двумя опечатками. Незнакомые имена и термины иногда исправляются ошибочно. Для кода выбирайте ручной режим.
+Для некоторых редких слов Т9 распознаёт перестановку, повтор или пропуск буквы. В словах длиной 8–22 буквы он также ищет варианты с двумя опечатками. В частотных словах из 12–22 букв Т9 распознаёт и некоторые сочетания трёх ошибок, если как минимум две из них — перестановки соседних букв. Незнакомые имена и термины иногда исправляются ошибочно. Для кода выбирайте ручной режим.
 
 Одна опечатка исправляется в текущей раскладке.
 
@@ -43,17 +60,17 @@
 | --- | --- | --- | --- |
 | `приыет` → **привет** | `спсибо` → **спасибо** | `helllo` → **hello** | `teh` → **the** |
 
-Т9 включён по умолчанию в режиме «Авто». На Mac переключатель находится в «Настройки → Исправления», в Windows — в меню значка AF в трее. В Windows выбор Т9 сохраняется после перезапуска. Приложение запускается на паузе. Чтобы начать работу, выберите «Авто».
+Включайте Т9 прямо в панели. На Mac он работает вместе с автосменой раскладки. В Windows переключатели независимы, поэтому можно оставить только Т9. При первом запуске снимите паузу.
 
 В TextEdit системная проверка иногда исправляет слово первой. Если до пробела Т9 распознал пропущенную букву, он проверяет результат редактора и может выбрать свой вариант. Например, из «overedicated» может получиться «overmedicated» вместо «overeducated». Эти слова означают разное. Если Т9 ошибся, сразу дважды нажмите Shift. Отдельную правку самого редактора можно отменить через ⌘Z.
 
 ## Windows
 
-<p align="center"><img src="assets/windows-panel.png" width="484" alt="Панель AFTSwitcher для Windows с режимами Авто, Вручную и Пауза"></p>
+<p align="center"><img src="assets/windows-panel.png" width="382" alt="Быстрая панель AFTSwitcher в трее Windows"> <img src="assets/windows-settings.png" width="382" alt="Настройки профилей и обновлений в Windows"></p>
 
-Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и выберите **«Авто»**. Проверить первое слово можно сразу во встроенном поле. Если Блокнот прервал замену, AFTSwitcher снимает своё выделение только после проверки активного поля, текста, границ выделения и раскладки. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
+Распакуйте весь ZIP, запустите **AFTSwitcher.exe** и снимите паузу через значок в трее. Проверить первое слово можно сразу во встроенном поле. Если Блокнот прервал замену, AFTSwitcher снимает своё выделение только после проверки активного поля, текста, границ выделения и раскладки. Для работы нужны стандартные раскладки English (US) и Русская. Наберите `ghbdtn` и пробел в Блокноте или текстовом поле Edge или Chrome. Дважды нажмите Shift для отмены. Пауза и выход доступны через значок в трее.
 
-Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v1.2.3).
+Сборка без цифровой подписи. Проверялась на Windows 11 ARM64 под эмуляцией x64. Поддержка Word, Excel и мессенджеров экспериментальная, выключена по умолчанию и пока не проверена в самих приложениях. В Excel предусмотрена только ручная замена в одной текстовой ячейке. [Ограничения и инструкция](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/tag/windows-v2.0.0).
 
 ## Mac
 
@@ -94,16 +111,16 @@
 
 ## Установка и первый запуск
 
-1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.3/AFTSwitcher-4.2.3-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v4.2.3/SHA256SUMS.txt).
-2. Откройте образ и перетащите **AFTSwitcher Native** в папку **Applications**.
-3. В Finder откройте **Программы** и дважды нажмите **AFTSwitcher Native**. Если приложение открылось, переходите к настройке.
+1. [Скачайте DMG](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.0/AFTSwitcher-5.0.0-arm64.dmg) из официального выпуска. Сверьте [SHA-256](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/releases/download/v5.0.0/SHA256SUMS.txt).
+2. Откройте образ и перетащите **AFTSwitcher** в папку **Applications**.
+3. В Finder откройте **Программы** и дважды нажмите **AFTSwitcher**. Если приложение открылось, переходите к настройке.
 
 ### Если macOS не может проверить разработчика
 
 Бета подписана ad hoc и не прошла нотарификацию Apple. Если вы доверяете этой копии, можно разрешить запуск только для AFTSwitcher.
 
 1. Закройте предупреждение. Откройте меню ** → Системные настройки → Конфиденциальность и безопасность**.
-2. Прокрутите до раздела **Безопасность**. Рядом с **AFTSwitcher Native** нажмите **«Открыть»**, затем **«Всё равно открыть»**. В некоторых версиях macOS сразу видна вторая кнопка.
+2. Прокрутите до раздела **Безопасность**. Рядом с **AFTSwitcher** нажмите **«Открыть»**, затем **«Всё равно открыть»**. В некоторых версиях macOS сразу видна вторая кнопка.
 3. Подтвердите действие по запросу macOS. В дальнейшем запускайте приложение обычным двойным щелчком.
 
 Кнопка доступна примерно час после попытки запуска. Если прошло больше времени, снова откройте приложение из «Программ». Если macOS сообщает о вредоносном ПО или повреждении файла, не запускайте его. [Инструкция Apple](https://support.apple.com/ru-ru/guide/mac-help/mh40616/mac)
@@ -112,19 +129,19 @@
 
 1. Нажмите значок AFTSwitcher в строке меню вверху экрана.
 2. Проверьте, что в macOS добавлены ABC или US и «Русская» или «Русская — ПК». В настройках приложения откройте «Песочница» → «Проверить раскладки».
-3. Программа запускается на паузе. Для исправления текста ей нужен «Универсальный доступ». Это широкое разрешение на управление Mac. Выдавайте его только при доверии к приложению в «Конфиденциальность и безопасность».
-4. Выберите «Авто» и нажмите «Возобновить». В новом пустом документе TextEdit наберите ghbdtn и пробел. Ожидается «привет». Сразу дважды нажмите Shift для отмены. В ручном режиме двойной Shift исправляет последнее слово или выделение.
+3. При первом запуске включена пауза. Для исправления текста ей нужен «Универсальный доступ». Это широкое разрешение на управление Mac. Выдавайте его только при доверии к приложению в «Конфиденциальность и безопасность».
+4. В панели включите «Раскладка». Если программа на паузе, нажмите «Включить». В новом пустом документе TextEdit наберите ghbdtn и пробел. Ожидается «привет». Сразу дважды нажмите Shift для отмены. В ручном режиме двойной Shift исправляет последнее слово или выделение.
 5. Если замена не подтвердилась, проверьте текст и курсор, смените поле и вернитесь. Для удаления завершите приложение, отзовите доступ и удалите его из «Программ».
 
 [Сообщить об ошибке / Report a bug](https://github.com/LLC-AFTeam-Tech/AFTSwitcher/issues) — укажите версию macOS, редактор и вымышленный пример. Не публикуйте личные данные.
 
 ## English
 
-Local Russian ↔ English layout correction and offline spelling repair. Try two small telescpoe followed by a space to get two small telescopes. The spelling engine checks related forms and preceding words. In TextEdit, it can reconcile its missing-letter prediction with a competing native suggestion. Double-tap Shift immediately to restore the original input. Windows remembers your T9 preference and starts paused. On Windows, the built-in test field now handles the first space directly. The local engine checks up to three preceding words and can repair two typos in a single word. Double-tap Shift to undo. This ad hoc build is not notarized. If macOS cannot verify the developer, follow the steps below only for a trusted copy.
+Local Russian ↔ English layout correction and spelling repair. Left-click the tray icon for controls, right-click to pause or resume. Double-tap Shift immediately to undo. Optional daily update checks use the public GitHub releases API. Typing data stays on your device. Download and install updates manually. The Mac beta is ad hoc signed and has not been notarized by Apple.
 
-Verify the DMG checksum, drag the app to Applications and launch it there. If the developer cannot be verified, go to **System Settings → Privacy & Security → Security** and choose **Open Anyway** for AFTSwitcher Native. Confirm when prompted. This option is available for about an hour after the launch attempt. Do not open files flagged as damaged or malicious. [Apple guide](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
+Verify the DMG checksum, drag the app to Applications and launch it there. If the developer cannot be verified, go to **System Settings → Privacy & Security → Security** and choose **Open Anyway** for AFTSwitcher. Confirm when prompted. This option is available for about an hour after the launch attempt. Do not open files flagged as damaged or malicious. [Apple guide](https://support.apple.com/en-us/guide/mac-help/mh40616/mac)
 
-Enable ABC or US and Russian or Russian PC input sources. Only grant Accessibility if you trust the app. It allows control of your Mac. Choose «Авто» and click «Возобновить» to resume. Try ghbdtn followed by a space in a blank TextEdit document. Double-tap Shift immediately to undo or use it in manual mode to convert a selection. Report only synthetic examples.
+Enable ABC or US and Russian or Russian PC input sources. Only grant Accessibility if you trust the app. It allows control of your Mac. Enable «Раскладка» and click «Включить». Try ghbdtn followed by a space in a blank TextEdit document. Double-tap Shift immediately to undo or use it in manual mode to convert a selection. Report only synthetic examples.
 
 ## Data credits
 
